@@ -1,6 +1,8 @@
 # Minimum System Requirements
 	- Linux Debian based operating system, at time Seqs-Extractor does not work in CentOS/Red Hat.
 	- Internet access is required during installation process
+# Download Seqs-extractor 
+To download the tool just [click here](https://github.com/patrick-douglas/Seqs-Extractor)
 
 # How to install, uninstall or reinstall:
 ### # Linux Mint/Ubuntu
