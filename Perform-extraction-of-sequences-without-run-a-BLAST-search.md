@@ -1,4 +1,4 @@
-# Th option **3** allow you to only extract your sequences using the BLAST results file (if you already performed a BLAST search), however you will need a **tabular BLAST results file** to use this option. 
+### The option **3** allow you to only extract your sequences using the BLAST results file (if you already performed a BLAST search), however you will need a **tabular BLAST results file** to use this option. 
 
 At time, BLAST extractor only can run with tabular file format. See [BLAST+ documentation](https://www.ncbi.nlm.nih.gov/books/NBK279690/) to get help about tabular format.
 
