@@ -3,7 +3,6 @@
 **Support, feedback or questions to patrick@ufpa.br**
 
 Version 1.0 (Mar 15, 2017) Copyright (c) 2017 By Patrick Douglas email: patrick@ufpa.br 
-Seqs-Extractor home page: https://seqs-extractor.sourceforge.io
 
 ## What Is Seqs-Extractor ?
 A simple tool to help extraction of:
