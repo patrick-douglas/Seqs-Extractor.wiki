@@ -11,3 +11,5 @@
     * [Perform a MISA search and extract sequences](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Perform-a-MISA-search-and-extract-sequences)
     * [Running MISA and extracting sequences (keep additional information in each the sequence ID)](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-MISA-and-extracting-sequences-(keep-additional-information-in-each-the-sequence-ID))
     * [Running an example for MISA analysis](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-an-example-for-MISA-analysis)
+* [Extracting sequences from any .FASTA file using any TEXT file](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Extracting-sequences-from-any-.FASTA-file-using-any-TEXT-file)
+    * 
