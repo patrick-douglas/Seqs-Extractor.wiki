@@ -1,4 +1,4 @@
-# The option **1** will perform a BLAST search using NCBI-BLAST+.
+## The option **1** will perform a BLAST search using NCBI-BLAST+.
 ### After select the option **1** you will need provide the informations bellow
 **1.1** You will be asked to choose between BLASTn or BLASTx (Others BLAST+ tools are not available at this moment)
 
