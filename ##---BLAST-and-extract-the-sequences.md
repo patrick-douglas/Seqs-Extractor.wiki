@@ -1,3 +1,5 @@
+
+***
 ## The option **2** will perform a BLAST search using NCBI-BLAST+ and after that will extract all sequences that match in a specific percentage (specified by user) with the subject database.
 
 
