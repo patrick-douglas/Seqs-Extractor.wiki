@@ -8,3 +8,4 @@
     * [Running an example for BLAST+ analysis using Seqs-Extractor](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-an-example-for-BLAST--analysis-using-Seqs-Extractor)
 * SSR analysis using Seqs-Extractor and MISA
     * [Perform extraction of sequences from a MISA file](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Perform-extraction-of-sequences-from-a-MISA-file)
+    * [Perform a MISA search and extract sequences](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Perform-a-MISA-search-and-extract-sequences)
