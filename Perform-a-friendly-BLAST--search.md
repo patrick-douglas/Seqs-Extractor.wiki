@@ -6,7 +6,7 @@
 
 **1.3** 	You will decide to format a BLAST database or to use an already formatted (see NCBI BLAST+ documentation to more details). 
 	
-**1.3.1**	[FORMAT A BLAST DATABASE] Enter the name of .FASTA file that you want to format.
+**1.3.1 [Format a BLAST database]** Enter the name of .FASTA file that you want to format.
 
  Example:
 
