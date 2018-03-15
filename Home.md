@@ -18,5 +18,8 @@ Seqs-Extractor allows you to run a MISA search and after extract the sequences, 
 
 It works with shell bash. Seqs-Extractor is developed for Linux, it should also work with any UNIX operating system with Debian based and was tested under 
 Linux Mint 17.3 xfce and Ubuntu 16.4 LTs.
+
+Seqs-Extractor it's also compatible with MAC OSX
+
 ## Download Seqs-Extractor
 Click [here](https://github.com/patrick-douglas/Seqs-Extractor/releases) to download the latest version of Seqs-Extractor
