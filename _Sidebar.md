@@ -16,4 +16,5 @@
     * [Running an example for extraction from any text file](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-an-example-for-extraction-from-any-text-file)
 * [Frequent asked questions (FAQ) and known bugs](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Frequent-asked-questions-(FAQ)-and-known-bugs)
 * [Third party software that comes with Seqs Extractor](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Third-party-software-that-comes-with-Seqs-Extractor)
-* [REFERENCES](https://github.com/patrick-douglas/Seqs-Extractor/wiki/REFERENCES)
+* [References](https://github.com/patrick-douglas/Seqs-Extractor/wiki/REFERENCES)
+* [Paper to cite Seqs-Extractor](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Paper-to-cite-Seqs-Extractor)
