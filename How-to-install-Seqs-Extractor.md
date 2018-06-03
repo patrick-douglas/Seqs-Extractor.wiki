@@ -1,5 +1,6 @@
 # Minimum System Requirements
 	- Linux Debian based operating system, at time Seqs-Extractor does not work in CentOS/Red Hat.
+	- MAC OSX Snow Leopard or higher
 	- Internet access is required during installation process
 ## Download Seqs-Extractor
 Click [here](https://github.com/patrick-douglas/Seqs-Extractor/releases) to download the latest version of **Seqs-Extractor**
