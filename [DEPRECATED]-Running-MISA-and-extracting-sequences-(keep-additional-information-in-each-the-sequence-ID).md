@@ -1,3 +1,4 @@
+## After update 1.1 Seqs-Extractor automatically detects the sequence ID and this option is no required anymore
 For users who needs to use extracted sequences of MISA search in [Trinity RNA-Seq differential expression pipeline](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression)  (Grabherr, M. G et al 2011), **Seqs-Extractor** allows a running-extraction that generates a .FASTA file whose sequences are named exactly as it was in the input file, maintaining additional information as **length** and **path** of the sequences in its IDs.
 
 NOTE: This option works only in RNA-Seq data assembled with Trinity (Grabherr, M. G et al 2011). 
