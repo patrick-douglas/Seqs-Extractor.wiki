@@ -23,3 +23,16 @@ Seqs-Extractor it's also compatible with MAC OSX (See [Minimum System Requiremen
 
 ## Download Seqs-Extractor
 Click [here](https://github.com/patrick-douglas/Seqs-Extractor/releases) to download the latest version of Seqs-Extractor
+
+## Paper to cite Seqs-Extractor:
+Avaliable at: https://peerj.com/preprints/3364/
+
+**Seqs-Extractor: Automated sequences extraction to reduce tedious manual corrections of large datasets**
+
+Patrick D C Pereira, Cleyssian Dias, Mauro A D Melo, Nara G M Magalhães, Cristovam G Diniz, Cristovam W P Diniz
+
+**Abstract**
+
+The analysis of large numbers of sequences requires the reduction of ambiguities during the analytical work to ensure that the effort will focus only on confirmed sequences. Performing this work automatically may help to minimize potential errors associated with tedious manual correction, allowing more effective results. Basic local alignment search tool (BLAST) seems to be the most widely used sequence analysis program. It is free, but commercial parties enhanced BLAST applications and charge a fee for their uses. There are some tools of public domain that can perform the search of microsatellites in the next generation sequencing (NGS) data, as the microsatellite identification tool (MISA), which has some features to discover microsatellites in large datasets. Here, we developed a basic shell script (BASH script) to be ran under Linux environment that can be used to extract from a sequence dataset only confirmed (BLASTed) sequences from both nucleotide (BLASTN) and protein (BLASTX) databases and extract sequences that contains microsatellites using MISA tool, using a friendly interface and no fees charged. Seqs-Extractor is a helpful tool that may enhance the analysis of large datasets in BLAST+ and MISA by minimizing the time of management, reducing potential errors caused by manipulating data and no fees charged. Seqs-Extractor is available at https://github.com/patrick-douglas/Seqs-Extractor/wiki.
+
+Cite: [EndNote](https://scholar.googleusercontent.com/scholar.enw?q=info:ME9W6dHAh0cJ:scholar.google.com/&output=citation&scisig=AAGBfm0AAAAAWs1Z87Z10x98M6TDZIWGWTpQHT1EPDfj&scisf=3&ct=citation&cd=-1&hl=en); [BibTex](https://scholar.googleusercontent.com/scholar.bib?q=info:ME9W6dHAh0cJ:scholar.google.com/&output=citation&scisig=AAGBfm0AAAAAWs1Z87Z10x98M6TDZIWGWTpQHT1EPDfj&scisf=4&ct=citation&cd=-1&hl=en); [RefMan](https://scholar.googleusercontent.com/scholar.ris?q=info:ME9W6dHAh0cJ:scholar.google.com/&output=citation&scisig=AAGBfm0AAAAAWs1Z87Z10x98M6TDZIWGWTpQHT1EPDfj&scisf=2&ct=citation&cd=-1&hl=en); [RefWorks](https://scholar.googleusercontent.com/scholar.rfw?q=info:ME9W6dHAh0cJ:scholar.google.com/&output=citation&scisig=AAGBfm0AAAAAWs1Z87Z10x98M6TDZIWGWTpQHT1EPDfj&scisf=1&ct=citation&cd=-1&hl=en)
