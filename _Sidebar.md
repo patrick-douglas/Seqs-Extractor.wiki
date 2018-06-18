@@ -9,7 +9,6 @@
 * SSR analysis using Seqs-Extractor and MISA
     * [Perform extraction of sequences from a MISA file](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Perform-extraction-of-sequences-from-a-MISA-file)
     * [Perform a MISA search and extract sequences](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Perform-a-MISA-search-and-extract-sequences)
-    * [Running MISA and extracting sequences (keep additional information in each the sequence ID)](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-MISA-and-extracting-sequences-(keep-additional-information-in-each-the-sequence-ID))
     * [Customize misa.ini file to modify parameters of SSRs identification](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Customize-misa.ini-file-to-modify-parameters-of-SSRs-identification)
     * [Running an example for MISA analysis](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-an-example-for-MISA-analysis)
 * [Extracting sequences from any .FASTA file using any TEXT file](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Extracting-sequences-from-any-.FASTA-file-using-any-TEXT-file)
