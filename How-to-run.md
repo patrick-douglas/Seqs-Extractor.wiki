@@ -3,7 +3,7 @@
 ## Open a terminal window and type:
 
 
-`seqs-extractor`
+`SeqsExtractor`
 
 ## Or just open Seqs-Extractor from Linux main menu   
 **NOTE: There is no desktop or launcher icon for MAC OSX**
