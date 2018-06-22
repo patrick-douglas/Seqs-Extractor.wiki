@@ -23,3 +23,7 @@ To use a file that is not in the working folder, enter the path with the file na
 The main Seqs-Extractor interface is like bellow:
 
 ![](https://github.com/patrick-douglas/Seqs-Extractor/raw/master/Linux-Debiam/screenshots/Screenshot_1.png)
+
+To use use any option just type the command like bellow:
+
+`SeqsExtractor -1` or Type `SeqsExtractor -h` to view the help page above!
