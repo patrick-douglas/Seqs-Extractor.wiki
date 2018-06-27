@@ -24,6 +24,14 @@ Seqs-Extractor it's also compatible with MAC OSX (See [Minimum System Requiremen
 ## Download Seqs-Extractor
 Click [here](https://github.com/patrick-douglas/Seqs-Extractor/releases) to download the latest version of Seqs-Extractor
 
+## Download Example files
+The option 8 in the SeqsExtractor main interface allows you to download **SeqsExtractor** example files, or you can download files by [clicking here](https://sourceforge.net/projects/seqs-extractor/files/example_files/)
+ to use this option just hit command bellow:
+
+`SeqsExtractor -8`
+
+Please, read the user manual to get more information, you also can access an example for [BLAST analysis using SeqsExtractor](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-an-example-for-BLAST--analysis-using-Seqs-Extractor)
+
 ## Paper to cite Seqs-Extractor:
 Avaliable at: https://peerj.com/preprints/3364/
 
