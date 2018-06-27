@@ -25,8 +25,8 @@ Seqs-Extractor it's also compatible with MAC OSX (See [Minimum System Requiremen
 Click [here](https://github.com/patrick-douglas/Seqs-Extractor/releases) to download the latest version of Seqs-Extractor
 
 ## Download Example files
-The option 8 in the SeqsExtractor main interface allows you to download **SeqsExtractor** example files, or you can download files by [clicking here](https://sourceforge.net/projects/seqs-extractor/files/example_files/)
- to use this option just hit command bellow:
+The option 8 in the SeqsExtractor main interface allows you to download **SeqsExtractor** example files, or you can download files by [clicking here](https://sourceforge.net/projects/seqs-extractor/files/example_files/).
+ To use this option just hit command bellow:
 
 `SeqsExtractor -8`
 
