@@ -11,7 +11,7 @@ Open a terminal window and type the following commands:
 
 	$ sudo -i
 
-	$ cd (to folder where you unpack the software files, EXAMPLE "cd /home/jhon/Downloads/seqs-extractor")
+	$ cd (to folder where you unpack the software files, EXAMPLE "cd /home/jhon/Downloads/seqs-extractor/Linux-Debian")
 
 	$ chmod +x installer.sh
 
