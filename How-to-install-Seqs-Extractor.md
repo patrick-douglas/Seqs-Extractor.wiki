@@ -6,6 +6,7 @@
 Click [here](https://github.com/patrick-douglas/Seqs-Extractor/releases) to download the latest version of **Seqs-Extractor**
 
 # How to install, uninstall or reinstall:
+>## NOTE: Make sure you have downloaded the latest [release of SeqsExtractor](https://github.com/patrick-douglas/Seqs-Extractor/releases)
 ### # Linux Mint/Ubuntu
 Open a terminal window and type the following commands:
 
