@@ -16,4 +16,4 @@
 * [Frequent asked questions (FAQ) and known bugs](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Frequent-asked-questions-(FAQ)-and-known-bugs)
 * [Third party software that comes with Seqs Extractor](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Third-party-software-that-comes-with-Seqs-Extractor)
 * [References](https://github.com/patrick-douglas/Seqs-Extractor/wiki/REFERENCES)
-* [DEPRECATED Options](https://github.com/patrick-douglas/Seqs-Extractor/wiki/%5BDEPRECATED-Options%5D)
+* [DEPRECATED Options](https://github.com/patrick-douglas/Seqs-Extractor/wiki/DEPRECATED-Options)
