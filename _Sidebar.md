@@ -13,9 +13,7 @@
     * [Running an example for MISA analysis](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-an-example-for-MISA-analysis)
 * [Extracting sequences from any .FASTA file using any TEXT file](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Extracting-sequences-from-any-.FASTA-file-using-any-TEXT-file)
     * [Running an example for extraction from any text file](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-an-example-for-extraction-from-any-text-file)
-
-* [Extracting Trinity Differential Expression transcripts](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Extracting-sequences-from-any-.FASTA-file-using-any-TEXT-file)
-
+* [Extracting Trinity Differential Expression transcripts](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Extracting-Trinity-Differential-Expression-transcripts)
 
 * [Frequent asked questions (FAQ) and known bugs](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Frequent-asked-questions-(FAQ)-and-known-bugs)
 * [Third party software that comes with Seqs Extractor](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Third-party-software-that-comes-with-Seqs-Extractor)
