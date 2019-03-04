@@ -2,7 +2,6 @@
 * [How to install](https://github.com/patrick-douglas/Seqs-Extractor/wiki/How-to-install-Seqs-Extractor)
 * [How to run](https://github.com/patrick-douglas/Seqs-Extractor/wiki/How-to-run)
 * BLAST+ in Seqs-Extractor
-    * [Perform a friendly BLAST search](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Perform-a-friendly-BLAST--search)
     * [BLAST and extract the sequences](https://github.com/patrick-douglas/Seqs-Extractor/wiki/BLAST-and-extract-the-sequences)
     * [Perform extraction of sequences without run a BLAST search](https://github.com/patrick-douglas/Seqs-Extractor/wiki/To-perform-extraction-without-run-a-BLAST-search)
     * [Running an example for BLAST+ analysis using Seqs-Extractor](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Running-an-example-for-BLAST--analysis-using-Seqs-Extractor)
@@ -18,4 +17,8 @@
 * [Frequent asked questions (FAQ) and known bugs](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Frequent-asked-questions-(FAQ)-and-known-bugs)
 * [Third party software that comes with Seqs Extractor](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Third-party-software-that-comes-with-Seqs-Extractor)
 * [References](https://github.com/patrick-douglas/Seqs-Extractor/wiki/REFERENCES)
-* [DEPRECATED Options](https://github.com/patrick-douglas/Seqs-Extractor/wiki/DEPRECATED-Options)
+* [DEPRECATED Options]
+    * [Running MISA and extracting sequences maintaining the additional information in the title](https://github.com/patrick-douglas/Seqs-Extractor/wiki/DEPRECATED-Options)
+    * [Perform a friendly BLAST search](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Perform-a-friendly-BLAST--search)
+
+
