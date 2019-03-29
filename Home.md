@@ -16,6 +16,8 @@ Seqs-Extractor allows you to run a MISA search and after extract the sequences, 
 
 - Sequences from any .FASTA file through a text file containing the IDs of the target sequences.
 
+- Sequences from Trinity DE pipeline
+
 It works with shell bash. Seqs-Extractor is developed for Linux, it should also work with any UNIX operating system with Debian based and was tested under 
 Linux Mint 17.3 xfce and Ubuntu 16.4 LTs.
 
