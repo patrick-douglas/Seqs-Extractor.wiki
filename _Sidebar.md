@@ -1,4 +1,4 @@
-* [Home](https://github.com/patrick-douglas/AutoHPC/wiki)
+* [Home](https://github.com/patrick-douglas/Seqs-Extractor/wiki)
 * [How to install](https://github.com/patrick-douglas/Seqs-Extractor/wiki/How-to-install-Seqs-Extractor)
 * [How to run](https://github.com/patrick-douglas/Seqs-Extractor/wiki/How-to-run)
 * BLAST+ in Seqs-Extractor
